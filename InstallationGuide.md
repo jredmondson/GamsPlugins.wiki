@@ -7,6 +7,7 @@
   * [Installation](#installation)
     * [Windows](#windows)
       * [Install Unreal Engine 4.24 from Launcher](#install-unreal-engine-424-from-launcher)
+      * [Build Unreal Engine 4.24](#build-unreal-engine-424)
       * [For Users](#for-users)
       * [For Repository Developers](#for-repository-developers)
     * [Linux Users](#linux-users)
@@ -14,6 +15,7 @@
       * [Generate and Build Makefiles](#generate-and-build-makefiles)
       * [Run the project in Editor or Game mode](#run-the-project-in-editor-or-game-mode)
     * [Linux Developers](#linux-developers)
+      * [Updating MADARA and GAMS](#updating-madara-and-gams)
     * [Mac](#mac)
 
 ---
