@@ -28,21 +28,51 @@ The sim_settings.mf file contains the core simulation settings. This can include
 
 The hertz rate of the GAMS controller that runs the MAPE loop of each agent
 
+```
+// set the number of times per second to run the GAMS multicontroller
+controller.hz=2.0; // run at 2hz
+controller.hz=0.5; // run at 0.5hz (once every 2 seconds)
+```
+
 ## Var: game.delay
 
 The delay in seconds after sim_settings.mf-based initialization before starting the main game loop. This also kicks in after a new map/level is loaded.
+
+```
+// delay in seconds before starting animation loop
+game.delay=5; // wait for 5 seconds
+```
 
 ## Var: game.hz
 
 The hertz rate of the main game loop. This loop controls animation speed and the transformation of agents in general (e.g., rotation, location, etc.)
 
+```
+// set the number of times per second to run the game loop
+// can be a fraction of 1 to run slower 
+game.hz=30.0; // run at 30hz
+game.hz=0.5; // run at 0.5hz (once every 2 seconds)
+```
+
 ## Var: karl_files
 
 A MADARA string vector of karl logics to evaluate on each agent that is initialized
 
+```
+// note that these files will be loaded by each agent in order
+// make sure that your files exist by creating them in the Content directory
+karl_files.size=2;
+karl_files.0="Scripts/Generic/agent_settings.mf";
+karl_files.1="Scripts/Move/line.mf";
+```
+
 ## Var: level
 
 The name of the level to load from Content. This should begin with `Maps/`. If you want to add maps to select from, please add your map to the `Content/Maps` directory.
+
+```
+level="Maps/Ocean";
+```
 
 ## Var: platform.animate
 
@@ -52,10 +82,23 @@ If not-zero, animate individual agents. For quadcopters, this typically involves
 
 The platform type to use. This is not case sensitive and supports models such as `ArDrone`, `DjiMavic`, `DjiPhantom`, and any other GAMS agent platform supported in Unreal. To use a random model, try keywords such as `random`, `randomquad`, `randomair`|`randomaerial`, etc.
 
+```
+platform.type="ardrone";
+platform.type="ArDrone"; // same effect as above
+platform.type="random"; // use a random platform type
+```
+
 ## Var: swarm.size
 
 The size of the agent swarm
 
+```
+// sets the size of the swarm to initialize in Unreal
+swarm.size=100; // create 100 agents
+swarm.size=1000; // create 1000 agents
+```
+
+---
 
 # File: transport_settings.mf
 
