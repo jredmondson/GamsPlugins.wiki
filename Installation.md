@@ -48,7 +48,7 @@ UE.sln (this should open in VS 2017)
 
 ### For Repository Developers
   * Download cmake for Windows (https://cmake.org/download/)
-  * Download perl for Windows (http://strawberryperl.com/)
+  * Download perl for Windows (http://strawberryperl.com/). Enable options that allow using `perl` from command line (i.e., add to PATH).
   * Download and install GAMS and MADARA via the following
 ```
 mkdir \code
