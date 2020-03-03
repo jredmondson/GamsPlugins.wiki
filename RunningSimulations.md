@@ -24,6 +24,8 @@ Simulations are instrumented from MADARA KaRL files that are located within the 
 
 The sim_settings.mf file contains the core simulation settings. This can include additional karl files to load on each agent before execution of agent logic begins. Useful variables include `karl_files`, `swarm.size`, `controller.hz`, `level`, `game.hz`, `game.delay`, `platform.type`, and `platform.animate`.
 
+---
+
 ## Var: controller.hz
 
 The hertz rate of the GAMS controller that runs the MAPE loop of each agent
@@ -34,6 +36,8 @@ controller.hz=2.0; // run at 2hz
 controller.hz=0.5; // run at 0.5hz (once every 2 seconds)
 ```
 
+---
+
 ## Var: game.delay
 
 The delay in seconds after sim_settings.mf-based initialization before starting the main game loop. This also kicks in after a new map/level is loaded.
@@ -42,6 +46,8 @@ The delay in seconds after sim_settings.mf-based initialization before starting 
 // delay in seconds before starting animation loop
 game.delay=5; // wait for 5 seconds
 ```
+
+---
 
 ## Var: game.hz
 
@@ -53,6 +59,8 @@ The hertz rate of the main game loop. This loop controls animation speed and the
 game.hz=30.0; // run at 30hz
 game.hz=0.5; // run at 0.5hz (once every 2 seconds)
 ```
+
+---
 
 ## Var: karl_files
 
@@ -66,6 +74,8 @@ karl_files.0="Scripts/Generic/agent_settings.mf";
 karl_files.1="Scripts/Move/line.mf";
 ```
 
+---
+
 ## Var: level
 
 The name of the level to load from Content. This should begin with `Maps/`. If you want to add maps to select from, please add your map to the `Content/Maps` directory.
@@ -74,9 +84,13 @@ The name of the level to load from Content. This should begin with `Maps/`. If y
 level="Maps/Ocean";
 ```
 
+---
+
 ## Var: platform.animate
 
 If not-zero, animate individual agents. For quadcopters, this typically involves spinning their rotors for thrust. If performance is an issue, set this to 0 (i.e., `platform.animate=0;`) to stop animations for the platforms.
+
+---
 
 ## Var: platform.type
 
@@ -87,6 +101,8 @@ platform.type="ardrone";
 platform.type="ArDrone"; // same effect as above
 platform.type="random"; // use a random platform type
 ```
+
+---
 
 ## Var: swarm.size
 
