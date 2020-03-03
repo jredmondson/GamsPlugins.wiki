@@ -78,10 +78,13 @@ karl_files.1="Scripts/Move/line.mf";
 
 ## Var: level
 
-The name of the level to load from Content. This should begin with `Maps/`. If you want to add maps to select from, please add your map to the `Content/Maps` directory.
+The name of the level to load from Content. It should be fine to just indicate the level name (not the full path). If you want to add maps to select from, please add your map to the `Content/Maps` directory.
 
 ```
-level="Maps/Ocean";
+level="Ocean"; // load the ocean level in Content/Maps
+level="Plains"; // plains level
+level="PrototypingHighBay"; // prototyping high bay at NRL
+level="BasicOutdoors"; // the basic outdoor map with just sky
 ```
 
 ---
