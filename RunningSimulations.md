@@ -102,6 +102,8 @@ The platform type to use. This is not case sensitive and supports models such as
 ```
 platform.type="ardrone";
 platform.type="ArDrone"; // same effect as above
+platform.type="random_quad"; // use a random quadcopter type
+platform.type="random_jet"; // use a random jet type
 platform.type="random"; // use a random platform type
 ```
 
