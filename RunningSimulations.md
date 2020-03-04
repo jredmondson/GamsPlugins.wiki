@@ -81,10 +81,10 @@ karl_files.1="Scripts/Move/line.mf";
 The name of the level to load from Content. It should be fine to just indicate the level name (not the full path). If you want to add maps to select from, please add your map to the `Content/Maps` directory.
 
 ```
-level="Ocean"; // load the ocean level in Content/Maps
-level="Plains"; // plains level
+level="Ocean";              // load the ocean level in Content/Maps
+level="Plains";             // plains level
 level="PrototypingHighBay"; // prototyping high bay at NRL
-level="BasicOutdoors"; // the basic outdoor map with just sky
+level="BasicOutdoors";      // the basic outdoor map with just sky
 ```
 
 ---
@@ -97,14 +97,14 @@ If not-zero, animate individual agents. For quadcopters, this typically involves
 
 ## Var: platform.type
 
-The platform type to use. This is not case sensitive and supports models such as `ArDrone`, `DjiMavic`, `DjiPhantom`, and any other GAMS agent platform supported in Unreal. To use a random model, try keywords such as `random`, `randomquad`, `randomair`|`randomaerial`, etc.
+The platform type to use. This is not case sensitive and supports models such as `ArDrone`, `DjiMavic`, `DjiPhantom`, and any other GAMS agent platform supported in Unreal. To use a random model, try keywords such as `random`, `random_quad`, `random_jet`, etc.
 
 ```
 platform.type="ardrone";
-platform.type="ArDrone"; // same effect as above
+platform.type="ArDrone";     // same effect as above
 platform.type="random_quad"; // use a random quadcopter type
-platform.type="random_jet"; // use a random jet type
-platform.type="random"; // use a random platform type
+platform.type="random_jet";  // use a random jet type
+platform.type="random";      // use a random platform type
 ```
 
 ---
