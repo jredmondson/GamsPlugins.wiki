@@ -164,7 +164,7 @@ Save the UE4_ROOT variable to your environment variables (e.g., in .bashrc) for 
 
 ### Build XCode Projects for UE4
 
-  * Open Xcode and Open Project "UE4.xcworkspace"
+  * Open Xcode and Open Project "$UE4_ROOT/UE4.xcworkspace"
      * Select ShaderCompileWorker->My Mac as Target
         * Select Product->Build in the Menu
      * Select UE4->My Mac as Target
