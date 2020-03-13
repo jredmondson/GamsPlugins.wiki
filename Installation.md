@@ -17,6 +17,9 @@
     * [Linux Developers](#linux-developers)
       * [Updating MADARA and GAMS](#updating-madara-and-gams)
     * [Mac](#mac)
+      * [Generate XCode Projects for UE4](#generate-xcode-projects-for-ue4)
+      * [Build XCode Projects for UE4](#generate-xcode-projects-for-ue4)
+      * [Generate and Build GamsPlugins](#generate-and-build-gamsplugins)
 
 ---
 
@@ -147,4 +150,25 @@ GamsPlugins/Scripts/Linux/copy_libs.sh
 
 Not currently supported.
 
+### Generate XCode Projects for UE4
+
+```
+git clone -b 4.24 git@github.com:EpicGames/UnrealEngine.git
+cd UnrealEngine
+./Setup.command
+./GenerateProjectFiles.command
+export UE4_ROOT=`pwd`
+```
+
+Save the UE4_ROOT variable to your environment variables (e.g., in .bashrc) for bash shell.
+
+### Build XCode Projects for UE4
+
+  * Open Xcode and Open Project "UE4.xcworkspace"
+     * Select ShaderCompileWorker->My Mac as Target
+        * Select Product->Build in the Menu
+     * Select UE4->My Mac as Target
+        * Select Product->Build in the Menu
+
+### Generate and Build GamsPlugins
 
