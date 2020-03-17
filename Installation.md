@@ -148,7 +148,7 @@ GamsPlugins/Scripts/Linux/copy_libs.sh
 
 ## Mac
 
-Not currently supported.
+This is currently compiling but is failing during loading the project due to Thread Sanitizer conflicts. If you can help us debug this, it would be appreciated.
 
 ### Generate XCode Projects for UE4
 
@@ -170,5 +170,14 @@ Save the UE4_ROOT variable to your environment variables (e.g., in .bashrc) for 
      * Select UE4->My Mac as Target
         * Select Product->Build in the Menu
 
-### Generate and Build GamsPlugins
 
+### Generate and Build GamsPlugins
+  * Run the following script
+
+```
+$GAMSPLUGINS_ROOT/scripts/mac/generate.sh
+```
+
+  * Open Xcode and open the project GamsPlugins.xcworkspace
+    * Select Product->Build
+  * Note that when you try to run this, it currently fails due to Thread Sanitizer. We haven't debugged through this yet, but we assume, for the moment, that you may have to disable Thread Sanitizer in the UE 4.24 build.
