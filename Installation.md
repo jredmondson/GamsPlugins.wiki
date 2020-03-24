@@ -1,4 +1,4 @@
-
+Wiki: Installation | [Running](RunningSimulations) | [Architecture](Architecture)
 
 ---
 
@@ -181,3 +181,9 @@ $GAMSPLUGINS_ROOT/scripts/mac/generate.sh
   * Open Xcode and open the project GamsPlugins.xcworkspace
     * Select Product->Build
   * Note that when you try to run this, it currently fails due to Thread Sanitizer. We haven't debugged through this yet, but we assume, for the moment, that you may have to disable Thread Sanitizer in the UE 4.24 build.
+
+---
+
+# Keep Exploring
+
+Wiki: Installation | [Running](RunningSimulations) | [Architecture](Architecture)
