@@ -1,3 +1,7 @@
+Wiki: [Installation](Installation) | Running | [Architecture](Architecture)
+
+---
+
 # Overview
 
 Simulations are instrumented from MADARA KaRL files that are located within the `Content/Scripts` directory. Follows is a description of what each of the files and variables mean.
@@ -128,3 +132,9 @@ swarm.size=1000; // create 1000 agents
 The game loop contains a knowledge base that may be configured with a MADARA transport to communicate with MADARA-based tools. This includes distributed probing tools like karl that may observe changes to the sim as it runs. The transport_settings.mf is in the standard MADARA format that is accessible from [madara::transport::TransportSettings::save_text](https://madara.readthedocs.io/en/latest/d1/d4e/classmadara_1_1transport_1_1TransportSettings.html#a38165c09d23b824b14128cd6b3bd588d).
 
 The default transport settings file may change from time-to-time but currently configures MADARA for a multicast transport that listens and transmits on multicast ip:port `"239.255.0.1:4150`
+
+---
+
+# Keep Exploring
+
+Wiki: [Installation](Installation) | Running | [Architecture](Architecture)
