@@ -4,7 +4,7 @@ Wiki: [Installation](Installation) | Running | [Architecture](Architecture)
 
 # Overview
 
-Simulations are instrumented from MADARA KaRL files that are located within the `Content/Scripts` directory. Follows is a description of what each of the files and variables mean.
+Simulations are instrumented from MADARA KaRL files that are located within the `Content/Scripts` directory. In this wiki, we will dive into a description of what each of the files and variables mean.
 
 ---
 
@@ -14,6 +14,7 @@ Simulations are instrumented from MADARA KaRL files that are located within the 
     * [Var: game.delay](#var-gamedelay)
     * [Var: game.hz](#var-gamehz)
     * [Var: karl_files](#var-karl_files)
+    * [Var: platform.max_speed](#var-platformmax_speed)
     * [Var: level](#var-level)
     * [Var: platform.animate](#var-platformanimate)
     * [Var: platform.type](#var-platformtype)
@@ -66,6 +67,12 @@ game.hz=0.5; // run at 0.5hz (once every 2 seconds)
 
 ---
 
+## Var: gams.log.level
+
+The minimum logging level for internal logging in GAMS. This log is saved at Saved/Logs/gams_log.txt.
+
+---
+
 ## Var: karl_files
 
 A MADARA string vector of karl logics to evaluate on each agent that is initialized
@@ -93,9 +100,21 @@ level="BasicOutdoors";      // the basic outdoor map with just sky
 
 ---
 
+## Var: madara.log.level
+
+The minimum logging level for internal logging in MADARA. This log is saved at Saved/Logs/madara_log.txt.
+
+---
+
 ## Var: platform.animate
 
 If not-zero, animate individual agents. For quadcopters, this typically involves spinning their rotors for thrust. If performance is an issue, set this to 0 (i.e., `platform.animate=0;`) to stop animations for the platforms.
+
+---
+
+## Var: platform.max_speed
+
+If specified, overrides each platform's maximum velocity. This is very useful in slowing things down or normalizing platform speeds, if that is helpful for development.
 
 ---
 
