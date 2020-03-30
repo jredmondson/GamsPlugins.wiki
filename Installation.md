@@ -181,7 +181,7 @@ $GAMSPLUGINS_ROOT/scripts/mac/generate.sh
 
   * Open Xcode and open the project GamsPlugins.xcworkspace
     * Select Product->Build
-  * Note that when you try to run this, it currently fails due to Thread Sanitizer. We haven't debugged through this yet, but we assume, for the moment, that you may have to disable Thread Sanitizer in the UE 4.24 build.
+  * Note that when you try to run this, it currently fails due to dlopen failure. However, otool is reporting all dependencies of the generated dylibs to be complete, so we're not sure what is causing this failure. If you have suggestions, please let us know, but everything appears to be building and linking correctly up to the final GamsPlugins.dylib linking.
 
 ---
 
