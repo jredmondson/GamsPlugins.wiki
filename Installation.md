@@ -1,4 +1,4 @@
-Wiki: Installation | [Running](RunningSimulations) | [Architecture](Architecture)
+Wiki: Installation | [Architecture](Architecture) | [Configuring](ConfiguringSimulations)
 
 ---
 
@@ -186,4 +186,4 @@ $GAMSPLUGINS_ROOT/scripts/mac/generate.sh
 
 # Keep Exploring
 
-Wiki: Installation | [Running](RunningSimulations) | [Architecture](Architecture)
+Wiki: Installation | [Architecture](Architecture) | [Configuring](ConfiguringSimulations)
