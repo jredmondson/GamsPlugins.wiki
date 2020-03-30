@@ -140,7 +140,7 @@ cd projects
 git clone -b windows_fixes https://github.com/jredmondson/gams.git
 git clone -b windows_fixes https://github.com/jredmondson/madara.git
 git clone https://github.com/jredmondson/GamsPlugins.git
-gams/scripts/linux/base_build.sh prereqs gams madara nocapnp clang-8
+gams/scripts/linux/base_build.sh prereqs gams madara nocapnp clang-8 cmake
 source ~/.gams/env.sh
 GamsPlugins/scripts/linux/copy_libs.sh
 ```
