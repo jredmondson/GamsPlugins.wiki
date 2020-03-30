@@ -1,10 +1,16 @@
-Wiki: [Installation](Installation) | Running | [Architecture](Architecture)
+Wiki: [Installation](Installation) | [Architecture](Architecture) | Configuring
 
 ---
 
 # Overview
 
-Simulations are instrumented from MADARA KaRL files that are located within the `Content/Scripts` directory. In this wiki, we will dive into a description of what each of the files and variables mean.
+Simulations are instrumented from MADARA KaRL files that are located within the `Content/Scripts` directory. In this wiki, we will dive into a description of what each of the files and variables mean and how they configure algorithms, platforms, and controllers within the Unreal Engine simulation.
+
+---
+
+# Settings Interaction View
+
+![Settings Interaction with GamsPlugins](https://imgur.com/KpLB3rK.png)
 
 ---
 
@@ -150,7 +156,7 @@ swarm.size=1000; // create 1000 agents
 
 [The Default transport_settings.mf file](https://github.com/jredmondson/GamsPlugins/blob/master/Content/Scripts/transport_settings.mf)
 
-The game loop contains a knowledge base that may be configured with a MADARA transport to communicate with MADARA-based tools. This includes distributed probing tools like karl that may observe changes to the sim as it runs. The transport_settings.mf is in the standard MADARA format that is accessible from [madara::transport::TransportSettings::save_text](https://madara.readthedocs.io/en/latest/d1/d4e/classmadara_1_1transport_1_1TransportSettings.html#a38165c09d23b824b14128cd6b3bd588d).
+The game loop contains a knowledge base that may be configured with a MADARA transport to communicate with MADARA-based tools. This includes distributed probing tools like karl that may observe changes to the sim as it runs. The transport_settings.mf is in the standard MADARA format that is accessible from [madara::transport::TransportSettings::save_text](https://madara.readthedocs.io/en/latest/d1/d4e/classmadara_1_1transport_1_1TransportSettings.html#a38165c09d23b824b14128cd6b3bd588d). For debugging purposes, you can view the last transport settings that were loaded and set during your simulation runs by checking the settings file logged at `Saved/Logs/actual_transport_settings.mf`.
 
 The default transport settings file may change from time-to-time but currently configures MADARA for a multicast transport that listens and transmits on multicast ip:port `"239.255.0.1:4150`
 
@@ -158,4 +164,4 @@ The default transport settings file may change from time-to-time but currently c
 
 # Keep Exploring
 
-Wiki: [Installation](Installation) | Running | [Architecture](Architecture)
+Wiki: [Installation](Installation) | [Architecture](Architecture) | Configuring
