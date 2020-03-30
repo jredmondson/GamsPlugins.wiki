@@ -77,7 +77,7 @@ game.hz=0.5; // run at 0.5hz (once every 2 seconds)
 
 ## Var: gams.log.level
 
-The minimum logging level for internal logging in GAMS. This log is saved at Saved/Logs/gams_log.txt.
+The minimum logging level for internal logging in GAMS. This log is saved at `Saved/Logs/gams_log.txt`.
 
 ---
 
@@ -110,7 +110,7 @@ level="BasicOutdoors";      // the basic outdoor map with just sky
 
 ## Var: madara.log.level
 
-The minimum logging level for internal logging in MADARA. This log is saved at Saved/Logs/madara_log.txt.
+The minimum logging level for internal logging in MADARA. This log is saved at `Saved/Logs/madara_log.txt`.
 
 ---
 
