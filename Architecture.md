@@ -1,4 +1,4 @@
-Wiki: [Installation](Installation) | [Running](RunningSimulations) | Architecture
+Wiki: [Installation](Installation) | Architecture | [Configuring](ConfiguringSimulations)
 
 ---
 
@@ -60,4 +60,4 @@ Other plugins are planned to be added, especially in support of machine learning
 
 # Keep Exploring
 
-Wiki: [Installation](Installation) | [Running](RunningSimulations) | Architecture
+Wiki: [Installation](Installation) | Architecture | [Configuring](ConfiguringSimulations)
